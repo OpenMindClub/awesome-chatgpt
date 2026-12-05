@@ -141,6 +141,8 @@
 - https://www.fluentify.io/ Fluentify is a free and open-source “Copilot for the web”.Unlike ChatGPT, there’s no need to chat or switch pages, and you don’t have to copy and paste. Just select the text and everything else is done automatically.
 - [ChatGPT Widescreen 🖥️](https://chatgptwidescreen.com/chrome) - Add Widescreen + Fullscreen modes to ChatGPT for enhanced viewing
 - [ChatGPT Infinity ∞](https://chatgptinfinity.com/chrome) - Generate endless answers from all-knowing ChatGPT (in any language!)
+- [AI Job Copilot by Tivrin](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) - 1-click AI autofill extension across Workday, Greenhouse, Lever, Ashby, iCIMS, and company career portals with ATS resume scoring and open-source ChatGPT Custom GPT Actions (`https://tivrin.com/openapi.json`).
+
 
 ### Greasemonkey Userscripts
 
