@@ -111,6 +111,7 @@
 ## Channel Resources
 
 ### GitHub Projects
+- [GPT Image MCP by Ace Data Cloud](https://github.com/AceDataCloud/OpenAIMCP/blob/main/GPT_IMAGE.md) - Generate or edit GPT Image assets from an MCP client and retrieve asynchronous results by task ID through a metered API.
 - [mariocandela/beelzebub](https://github.com/mariocandela/beelzebub) - Go based low code Honeypot Framework with Enhanced Security, leveraging OpenAI GPT for System Virtualization
 - [lencx/ChatGPT](https://github.com/lencx/ChatGPT) - ChatGPT Desktop Application
 - [manno/chatgpt-linux-assistant](https://github.com/manno/chatgpt-linux-assistant) - An ai assistant in your CLI.
